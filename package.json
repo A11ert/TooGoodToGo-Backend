@@ -8,6 +8,6 @@
     "dev": "node --watch server.js"
   },
   "keywords": ["nodejs", "http", "too-good-to-go"],
-  "author": "Yernaz Amangeldin, Zhubanazar Meyirzhan, Oshanbay Amir",
+  "author": "Yernaz Amangeldin, Meiyrzhan Zhubanazar, Amir Oshanbay",
   "license": "ISC"
 }
