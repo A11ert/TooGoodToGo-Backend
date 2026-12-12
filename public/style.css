@@ -1,0 +1,175 @@
+/* Too Good To Go Astana — shared styles for all pages */
+:root {
+    --peach: #fde0c1;
+    --cream: #fff4e6;
+    --card: #ffffff;
+    --maroon: #6e0402;
+    --red: #950603;
+    --orange: #c8501e;
+    --ink: #1f1410;
+    --text: #5a453b;
+    --leaf: #2f6b4f;
+    --line: rgba(110, 4, 2, 0.15);
+}
+
+* {
+    box-sizing: border-box;
+}
+
+body {
+    margin: 0;
+    background: var(--peach);
+    color: var(--ink);
+    font-family: "Segoe UI", system-ui, sans-serif;
+    line-height: 1.6;
+}
+
+/* navigation */
+.navbar {
+    background: var(--maroon);
+    padding: 14px 24px;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    flex-wrap: wrap;
+    gap: 10px;
+}
+
+.logo {
+    color: var(--cream);
+    font-weight: 700;
+    font-size: 20px;
+    text-decoration: none;
+}
+
+.nav-links a {
+    color: var(--cream);
+    text-decoration: none;
+    margin-left: 20px;
+    font-weight: 500;
+}
+
+.nav-links a:hover {
+    color: var(--peach);
+    text-decoration: underline;
+}
+
+/* page content */
+main {
+    max-width: 900px;
+    margin: 0 auto;
+    padding: 40px 24px;
+}
+
+h1 {
+    color: var(--maroon);
+    font-size: 36px;
+    margin: 0 0 8px;
+}
+
+h2 {
+    color: var(--maroon);
+    margin-top: 36px;
+}
+
+.lead {
+    color: var(--text);
+    font-size: 19px;
+}
+
+.card {
+    background: var(--card);
+    border: 1px solid var(--line);
+    border-radius: 14px;
+    padding: 18px 22px;
+    margin: 14px 0;
+}
+
+.cards {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(240px, 1fr));
+    gap: 14px;
+}
+
+.cards .card {
+    margin: 0;
+}
+
+.card h3 {
+    margin: 0 0 6px;
+    color: var(--red);
+}
+
+.card p {
+    margin: 0;
+    color: var(--text);
+}
+
+.features li {
+    margin: 6px 0;
+}
+
+.week {
+    color: var(--leaf);
+    font-weight: 600;
+}
+
+a {
+    color: var(--red);
+}
+
+table {
+    width: 100%;
+    border-collapse: collapse;
+    background: var(--card);
+    border-radius: 14px;
+    overflow: hidden;
+}
+
+th,
+td {
+    text-align: left;
+    padding: 10px 14px;
+    border-bottom: 1px solid var(--line);
+}
+
+th {
+    background: var(--cream);
+    color: var(--maroon);
+}
+
+/* 404 page */
+.not-found {
+    text-align: center;
+    padding-top: 60px;
+}
+
+.not-found .code {
+    font-size: 96px;
+    font-weight: 800;
+    color: var(--red);
+    margin: 0;
+}
+
+.button {
+    display: inline-block;
+    background: var(--red);
+    color: #fff;
+    padding: 10px 22px;
+    border-radius: 999px;
+    text-decoration: none;
+    font-weight: 600;
+    margin-top: 16px;
+}
+
+.button:hover {
+    background: var(--maroon);
+}
+
+footer {
+    text-align: center;
+    color: var(--text);
+    font-size: 14px;
+    padding: 24px;
+    border-top: 1px solid var(--line);
+}
