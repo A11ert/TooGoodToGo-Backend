@@ -1,0 +1,13 @@
+{
+  "name": "toogoodtogo-backend",
+  "version": "1.0.0",
+  "description": "Too Good To Go Astana: back end for Web Technologies 2 (Assignment 1, Node.js core modules)",
+  "main": "server.js",
+  "scripts": {
+    "start": "node server.js",
+    "dev": "node --watch server.js"
+  },
+  "keywords": ["nodejs", "http", "too-good-to-go"],
+  "author": "Yernaz Amangeldin, Zhubanazar Meyirzhan, Oshanbay Amir",
+  "license": "ISC"
+}
