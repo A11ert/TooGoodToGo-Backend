@@ -10,7 +10,6 @@ Node.js core modules only (`http`, `fs`, `path`), without Express.
 | Name | Group |
 |------|-------|
 | Yernaz Amangeldin | IT-2507 |
-| Meiyrzhan Zhubanazar | IT-2507 |
 | Amir Oshanbay | IT-2507 |
 
 ## Install and run
